@@ -1,0 +1,21 @@
+:root {
+	--header-height: 3rem;
+	--nav-width: 68px;
+	/*--nav-width: 1px;*/
+	--menu-panel:#121214;
+	--menu-ftpanel:#efefef;
+	/*--first-color: #762b95;*/
+	--first-color:#f3f4f5;
+	--first-ftcolor:#505457;
+	--first-color-hover: #9a26cc;
+	--first-color-click: #b01dee;
+	--first-color-light: #efecfb;
+	--fisrt-color-dark:#562185;
+	--white-color: #F7F6FB;
+    --bg-color: #f8fafb;
+	--body-font: 'Nunito', sans-serif;
+	--normal-font-size: 1rem;
+	--tool-icon-black:#9494a5;
+	--tool-icon-white:#ededf4;
+	--z-fixed: 100
+}
